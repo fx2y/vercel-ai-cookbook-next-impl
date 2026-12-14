@@ -13,8 +13,8 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@ai-sdk/openai": "^1.1.11",
-    "ai": "^4.1.41",
+    "@ai-sdk/openai": "^4.0.134",
+    "ai": "^7.1.5",
     "axios": "^1.7.9",
     "next": "^15.1.7",
     "react": "^19.0.0",
